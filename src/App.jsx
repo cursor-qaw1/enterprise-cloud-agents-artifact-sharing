@@ -46,6 +46,14 @@ export default function App() {
           ))}
         </ul>
       )}
+
+      <button
+        className="test-button"
+        type="button"
+        onClick={() => console.log('Testing 123')}
+      >
+        Test Button
+      </button>
     </main>
   )
 }
